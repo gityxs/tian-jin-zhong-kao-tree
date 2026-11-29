@@ -1,11 +1,11 @@
-@font-face {
+/* @font-face {
 	font-family: 'CMDYSJ';
 	src: url(CMDYSJ.TTF);
-}
+} */
 * {
 	transition-duration: 0.5s;
 	text-align: center;
-	font-family: "CMDYSJ", "Source Han Sans CN", "Courier Prime", "Lucida Console", monospace;
+	font-family: monospace;
 	font-weight: 600;
 	table-align: center;
 	margin: auto;
@@ -211,10 +211,10 @@ ul {
 
 .sideLayers {
 	z-index: 10000;
-	pointer-events:auto;
+	pointer-events: auto;
 	position: absolute;
-	right: 55px;
-	top: 65px;
+	right: 20px;
+	top: 320px;
 	background-color: transparent;
 }
 
