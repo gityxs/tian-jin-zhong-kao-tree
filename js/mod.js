@@ -3,7 +3,7 @@ let modInfo = {
 	id: "Ignotus",
 	author: "Lixiaohan as a student from Tianjin Zili High School,Class3,Grade9",
 	pointsName: "学分",
-	modFiles: ["layers.js", "subjects.js", "chemistry.js", "biology.js", "politics.js", "history_geo.js", "milestones.js", "achievements_extra.js", "synergy.js", "achievements_more.js", "achievements_story.js", "tree.js"],
+	modFiles: ["layers.js", "subjects.js", "chemistry.js", "biology.js", "politics.js", "history_geo.js", "exam_quick_submit.js", "milestones.js", "achievements_extra.js", "synergy.js", "achievements_more.js", "achievements_story.js", "tree.js"],
 
 	discordName: "",
 	discordLink: "",
@@ -13,11 +13,19 @@ let modInfo = {
 
 // Set your version in num and name
 let VERSION = {
-	num: "Beta v0.18.1.20231105",
-	name: "Tab Fix",
+	num: "Beta v0.18.2.20231106",
+	name: "Submit Fix",
 }
 
 let changelog = `
+中考树v0.18.2.20231106：Submit Fix<br>
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
+- 修复交卷按钮在长试卷底部不容易看到的问题。<br>
+- 语文 / 英语 / 历史 / 地理考试页面增加固定右下角「交卷」按钮。<br>
+- 快捷交卷按钮只在对应考试进行中显示，交卷后自动消失。<br>
+- 保留试卷底部原有交卷按钮，两种方式都能交卷。<br>
+<br>
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
 中考树v0.18.1.20231105：Tab Fix<br>
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
 - 修复参加中考后语文 / 英语等考试标签页不能立即显示的问题。<br>
