@@ -3,7 +3,7 @@ let modInfo = {
 	id: "Ignotus",
 	author: "Lixiaohan as a student from Tianjin Zili High School,Class3,Grade9",
 	pointsName: "学分",
-	modFiles: ["layers.js", "subjects.js", "chemistry.js", "biology.js", "politics.js", "history_geo.js", "exam_quick_submit.js", "milestones.js", "achievements_extra.js", "synergy.js", "achievements_more.js", "achievements_story.js", "tree.js"],
+	modFiles: ["layers.js", "subjects.js", "chemistry.js", "biology.js", "politics.js", "history_geo.js", "exam_quick_submit.js", "milestones.js", "achievements_extra.js", "synergy.js", "achievements_more.js", "achievements_story.js", "achievements_acts.js", "tree.js"],
 
 	discordName: "",
 	discordLink: "",
@@ -13,11 +13,21 @@ let modInfo = {
 
 // Set your version in num and name
 let VERSION = {
-	num: "Beta v0.18.2.20231106",
-	name: "Submit Fix",
+	num: "Beta v0.19.0.20231112",
+	name: "Acts",
 }
 
 let changelog = `
+中考树v0.19.0.20231112：Acts<br>
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
+- 成就显示改为原作者的「剧情 + 7 个成就 = 一幕」模式。<br>
+- 300 个成就分成 42 幕正常剧情，每幕 7 个成就。<br>
+- 最后一幕为隐藏幕「1.8e308」，包含 6 个隐藏成就。<br>
+- 新增「幕」页签，支持上一幕、下一幕和回到第一幕。<br>
+- 每一幕显示独立剧情、本幕完成度和 7 个成就。<br>
+- 移除重复的分类成就页，统一从「幕」页面查看全部成就。<br>
+<br>
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
 中考树v0.18.2.20231106：Submit Fix<br>
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
 - 修复交卷按钮在长试卷底部不容易看到的问题。<br>

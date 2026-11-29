@@ -102,3 +102,38 @@
 	background-color: #aaaa00;
 	box-shadow: 0 0 24px rgba(255, 255, 0, 0.7);
 }
+
+.actStoryBox {
+	width: min(680px, 92%);
+	margin: 10px auto;
+	padding: 14px 18px;
+	border: 2px solid #777;
+	border-radius: 12px;
+	background: #181818;
+	color: #dedede;
+	text-align: left;
+	line-height: 1.75;
+	font-size: 15px;
+}
+.actNav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+	margin: 16px auto;
+	font-size: 15px;
+}
+.actNavButton {
+	background: #222;
+	color: #eee;
+	border: 2px solid #777;
+	border-radius: 10px;
+	padding: 7px 14px;
+	font-size: 15px;
+	cursor: pointer;
+}
+.actNavButton:hover {
+	background: #3a3a3a;
+	box-shadow: 0 0 10px #fff;
+}
