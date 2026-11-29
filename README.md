@@ -1,6 +1,35 @@
-# 天津中考树：Rewards
+# 天津中考树：Acts
 
-《天津中考树》的 Rewards 更新。游戏以天津中考为背景，用增量/模组树的方式重走初中三年：语文、英语、数学理论、中考分数、经验、自动化与排行榜层层嵌套。
+《天津中考树》的 Acts 更新。游戏以天津中考为背景，用增量/模组树的方式重走初中三年：语文、英语、数学理论、中考分数、经验、自动化与排行榜层层嵌套。
+
+## v0.19.0 Acts
+
+- 成就显示改为原作者的「剧情 + 7 个成就 = 一幕」模式。
+- 300 个成就分成 42 幕正常剧情，每幕 7 个成就。
+- 最后一幕为隐藏幕「1.8e308」，包含 6 个隐藏成就。
+- 新增「幕」页签，支持上一幕、下一幕和回到第一幕。
+- 每一幕显示独立剧情、本幕完成度和 7 个成就。
+- 移除重复的分类成就页，统一从「幕」页面查看全部成就。
+
+## v0.18.2 Submit Fix
+
+- 修复交卷按钮在长试卷底部不容易看到的问题。
+- 语文 / 英语 / 历史 / 地理考试页面增加固定右下角「交卷」按钮。
+- 快捷交卷按钮只在对应考试进行中显示，交卷后自动消失。
+- 保留试卷底部原有交卷按钮，两种方式都能交卷。
+
+## v0.18.1 Tab Fix
+
+- 修复参加中考后语文 / 英语等考试标签页不能立即显示的问题。
+- 标签页解锁条件改为渲染时动态判断，不再需要刷新页面。
+- 进入考试后「中文」标签立即出现；英语开考后对应标签也会立即出现。
+
+## v0.18.0 Classic
+
+- 恢复原版 The Modding Tree 视觉，移除表格皮肤。
+- 树节点恢复圆形，卡片、按钮、标签页、里程碑和提示框恢复原版样式。
+- 保留主科同排、理科训练层、300 成就、166 里程碑、15 组联动和成长档案。
+- 侧栏下移等布局修正继续保留，避免层级节点重叠。
 
 ## v0.17.0 Rewards
 
@@ -171,7 +200,7 @@
 - 新增体育成就页签，并修复成就页报错。
 - 物理层曾在此版本加入；v0.8.0 曾删除，v0.10.0 已恢复。旧 Rebirth 原型仍保留在 `Old Things/rebirth-prototype.js`，不再加载。
 
-更完整的截图对照、规则说明和测试方法见 [PHYSICS.md](PHYSICS.md)、[CHEMISTRY.md](CHEMISTRY.md)、[BIOLOGY.md](BIOLOGY.md)、[PE.md](PE.md)、[POLITICS.md](POLITICS.md)、[HISTORY_GEO.md](HISTORY_GEO.md)、[MILESTONES.md](MILESTONES.md)。成就扩展见 [ACHIEVEMENTS.md](ACHIEVEMENTS.md)，成就剧情见 [STORY.md](STORY.md)，跨学科联动见 [SYNERGY.md](SYNERGY.md)，表格皮肤见 [STYLE.md](STYLE.md)。
+更完整的截图对照、规则说明和测试方法见 [PHYSICS.md](PHYSICS.md)、[CHEMISTRY.md](CHEMISTRY.md)、[BIOLOGY.md](BIOLOGY.md)、[PE.md](PE.md)、[POLITICS.md](POLITICS.md)、[HISTORY_GEO.md](HISTORY_GEO.md)、[MILESTONES.md](MILESTONES.md)。成就扩展见 [ACHIEVEMENTS.md](ACHIEVEMENTS.md)，成就剧情见 [STORY.md](STORY.md)，跨学科联动见 [SYNERGY.md](SYNERGY.md)，界面样式见 [STYLE.md](STYLE.md)。
 
 ## 原始引擎
 
