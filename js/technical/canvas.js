@@ -39,19 +39,22 @@ function drawTree() {
 	if (!retrieveCanvasData()) return;
 	ctx.clearRect(0, 0, canvas.width, canvas.height);
 	for (layer in layers){
+		if (!tmp[layer] || !layers[layer]) continue;
 		if (tmp[layer].layerShown == true && tmp[layer].branches){
 			for (branch in tmp[layer].branches)
 				{
 					drawTreeBranch(layer, tmp[layer].branches[branch])
 				}
 		}
-		for(id in layers[layer].upgrades) {
-			if (tmp[layer].upgrades[id].branches) {
-				for (branch in tmp[layer].upgrades[id].branches)
-				{
-					drawTreeBranch(id, tmp[layer].upgrades[id].branches[branch], "upgrade-" + layer + "-")
-				}
+		if (layers[layer].upgrades && tmp[layer].upgrades) {
+			for(id in layers[layer].upgrades) {
+				if (tmp[layer].upgrades[id] && tmp[layer].upgrades[id].branches) {
+					for (branch in tmp[layer].upgrades[id].branches)
+					{
+						drawTreeBranch(id, tmp[layer].upgrades[id].branches[branch], "upgrade-" + layer + "-")
+					}
 
+				}
 			}
 		}
 	}

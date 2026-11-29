@@ -13,11 +13,18 @@ let modInfo = {
 
 // Set your version in num and name
 let VERSION = {
-	num: "Beta v0.19.0.20231112",
-	name: "Acts",
+	num: "Beta v0.19.1.20231113",
+	name: "Pages",
 }
 
 let changelog = `
+中考树v0.19.1.20231113：Pages<br>
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
+- 添加 .nojekyll，确保 GitHub Pages 直接按静态文件发布。<br>
+- 修复页面初次加载时 canvas 绘制读取未初始化层级导致的报错。<br>
+- 保持 main 分支根目录作为 GitHub Pages 发布源。<br>
+<br>
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
 中考树v0.19.0.20231112：Acts<br>
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-<br>
 - 成就显示改为原作者的「剧情 + 7 个成就 = 一幕」模式。<br>
